@@ -79,13 +79,6 @@ The report uses measures like:
 
 ---
 
-## Suggested Improvements (Optional)
-- Add a “Top 10 ROI” visual to complement “Top Profit”
-- Add a scatter of **ratings vs profit** to test whether higher-rated films are also higher earning
-- Add a KPI for “Highest Rated Film” (IMDb/RT/Metacritic)
-
----
-
 ## Screenshots
 
 <img width="2048" height="1127" alt="image" src="https://github.com/user-attachments/assets/e1140c77-68f0-4a1d-8794-38ac1d8e6300" /> 
