@@ -13,7 +13,7 @@ The goal is to show how Pixar’s financial outcomes change over time and how fi
 
 ## Pages in the Report
 
-### 1) Pixar Financial Performance Dashboard
+Pixar Financial Performance Dashboard
 **What it shows**
 - **Budget vs Worldwide Gross over time** (Release Year line chart)
 - **Top films by Profit** (bar chart)
@@ -29,7 +29,7 @@ The goal is to show how Pixar’s financial outcomes change over time and how fi
 
 ---
 
-### 2) Pixar Ratings & Reception Dashboard
+Pixar Ratings & Reception Dashboard
 **What it shows**
 - **Wins vs Nominations by award category**
 - **Average ratings over time** (IMDb, Rotten Tomatoes, Metacritic)
@@ -38,7 +38,7 @@ The goal is to show how Pixar’s financial outcomes change over time and how fi
 
 ---
 
-### 3) Key Insights
+Key Insights
 This page summarizes takeaways with KPI-style highlights (ex: highest ROI, highest profit, total profit, award wins) and short written insights.
 
 ---
